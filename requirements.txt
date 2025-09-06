@@ -1,0 +1,23 @@
+langchain==0.3.27
+langchain-community==0.3.29
+langchain-groq==0.3.7
+PyMuPDF==1.26.4
+ipykernel
+unstructured[pdf]==0.18.14
+
+sentence-transformers==5.1.0
+torch==2.2.0+cpu --extra-index-url https://download.pytorch.org/whl/cpu
+
+chromadb==1.0.20
+qdrant-client==1.15.1
+rank-bm25==0.2.2
+
+ragas==0.3.2
+openrouter==1.0
+langchain-google-genai==2.1.10
+
+pydantic==2.11.7
+
+fastapi==0.115.0
+uvicorn==0.32.0
+

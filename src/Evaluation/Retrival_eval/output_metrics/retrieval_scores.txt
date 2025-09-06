@@ -1,0 +1,7 @@
+--- Retriever Evaluation Scores ---
+
+bm25: {'context_precision': 0.7250, 'context_recall': 0.8500}
+semantic: {'context_precision': 0.9600, 'context_recall': 0.9750}
+hybrid_bm25_0.3_semantic_0.7: {'context_precision': 0.8821, 'context_recall': 1.0000}
+hybrid_bm25_0.4_semantic_0.6: {'context_precision': 0.8821, 'context_recall': 1.0000}
+hybrid_bm25_0.5_semantic_0.5: {'context_precision': 0.8598, 'context_recall': 1.0000}
