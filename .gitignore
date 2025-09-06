@@ -56,10 +56,9 @@ Thumbs.db
 .env.*.local
 
 # Data files
-Data/
+nootebook/
 data/
-nootebook/chunks/
-nootebook/qdrant_data/
+
 
 # Lock files
 uv.lock
