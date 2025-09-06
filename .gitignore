@@ -55,10 +55,8 @@ Thumbs.db
 .env.local
 .env.*.local
 
-# Data files
+# Notebook files (excluding Data folder)
 nootebook/
-data/
-
 
 # Lock files
 uv.lock

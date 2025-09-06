@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Knowledge Management System (KMS)
 
 A cutting-edge Retrieval-Augmented Generation (RAG) system designed to transform company documentation into an intelligent knowledge base for answering internal questions with precision and context.
@@ -106,19 +106,19 @@ Full RAG Pipeline - AFTER (Latest Results):
 
 ### 💡 Key Improvements & Solutions
 
-We've significantly enhanced our system's performance through targeted improvements:
+I've significantly enhanced our system's performance through targeted improvements:
 
-#### 🔍 Increased Answer Correctness (↑ 5.4%)
+#### 🔍 Increased Answer Correctness 
 - Enhanced the prompt to focus on extracting key terms and facts from context
 - Added explicit instructions to avoid assumptions or hallucinations
 - Improved context utilization by structuring responses more effectively
 
-#### 🛡️ Ensured Perfect Faithfulness (1.0000)
+#### 🛡️ Ensured Perfect Faithfulness 
 - Strengthened prompt constraints to only use provided context
 - Added explicit warnings against adding external information
 - Implemented clearer guidelines for handling incomplete context
 
-#### 🎯 Improved Answer Relevancy (↑ 42.3%!)
+#### 🎯 Improved Answer Relevancy 
 - Refined system prompt to focus on structured, complete answers
 - Added guidelines for presenting multiple points as bullet points or numbered steps
 - Optimized response format to directly address the question without irrelevant information
@@ -127,7 +127,6 @@ The semantic retriever achieved the highest individual scores, demonstrating exc
 
 ## Key Features
 
-- **Multi-Model Support**: Compatible with Google Gemini and Groq LLMs
 - **Modular Architecture**: Clean separation of concerns for easy maintenance
 - **Comprehensive Evaluation**: Built-in metrics for continuous improvement
 - **Production Ready**: FastAPI interface with proper error handling
@@ -159,9 +158,9 @@ KMS/
 - **Embeddings**: Sentence Transformers (all-MiniLM-L6-v2)
 - **Vector Store**: Qdrant
 - **Retrieval**: BM25 + Hybrid Search
-- **LLMs**: Google Gemini / Groq
+- **LLMs**: Google Gemini
 - **Evaluation**: Ragas framework
-- **Document Processing**: PyMuPDF, Unstructured
+- **Document Processing**: PyMuPDF
 
 ## Development
 
